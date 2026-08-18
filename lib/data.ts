@@ -1,0 +1,253 @@
+export const NAV_LINKS = [
+  { href: "/", label: "首页" },
+  { href: "/ai-learning", label: "AI学习" },
+  { href: "/svganimate", label: "AI动画" },
+  { href: "/articles", label: "博客" },
+] as const;
+
+export const HERO_TAGS = [
+  { href: "/ai-programming", label: "AI编程" },
+  { href: "/learn-claude-code", label: "Claude Code" },
+  { href: "/articles?category=network-security", label: "网络安全" },
+  { href: "/articles?category=operate-system", label: "操作系统" },
+  { href: "/articles?category=reverse-engineering", label: "逆向工程" },
+  { href: "/tools", label: "开源项目" },
+  { href: "/knowledge-planet", label: "知识星球" },
+] as const;
+
+export const COURSES = [
+  {
+    href: "/ai-llm",
+    cover: "/images/ai-llm-cover.png",
+    title: "AI大模型学习：从向量到Transformer",
+    desc: "一步一阶，从向量走到 Transformer 核心架构，30 课沉浸式教学，配大量交互可视化。",
+    badge: "免费",
+    badgeFree: true,
+    tags: ["大模型原理", "交互可视化"],
+    meta: "免费学习",
+    type: "图文教程",
+  },
+  {
+    href: "/learn-claude-code",
+    cover: "/images/claude-code-cover.png",
+    title: "AI智能体学习：Claude Code 教程",
+    desc: "系统拆解 Claude Code 的使用方法与源码架构，涵盖 Tools、MCP、Agent 与提示词工程。",
+    badge: "免费",
+    badgeFree: true,
+    tags: ["Claude Code", "源码精读"],
+    meta: "免费学习",
+    type: "源码教程",
+  },
+  {
+    href: "/ai-programming",
+    cover: "/images/ai-programming-interactive-cover.png",
+    title: "AI编程基础知识：互动模式",
+    desc: "像闯关游戏一样学 AI 编程，零基础掌握计算机、网络、Web、数据库与 AI 核心知识。",
+    badge: "免费",
+    badgeFree: true,
+    tags: ["AI编程", "闯关互动"],
+    meta: "免费学习",
+    type: "互动闯关",
+  },
+  {
+    href: "/ai-programming/tutorials",
+    cover: "/images/ai-programming-article-cover.png",
+    title: "AI编程基础知识：图文模式",
+    desc: "同一套 AI 编程知识体系的图文阅读版，章节清晰、随查随看，适合系统通读与回顾。",
+    badge: "免费",
+    badgeFree: true,
+    tags: ["AI编程", "图文阅读"],
+    meta: "免费学习",
+    type: "图文教程",
+  },
+  {
+    href: "/knowledge-planet",
+    cover: "/images/course5-ai-video-agent.png",
+    title: "《AI编程训练营第二期：AI视频制作智能体开发》",
+    desc: "手把手带你用AI开发一款视频制作智能体，自动完成脚本、分镜、旁白、配乐与导出。",
+    badge: "星球专属",
+    badgeFree: false,
+    tags: ["AI视频", "智能体开发", "训练营第二期"],
+    meta: "300 学员",
+    type: "视频课程",
+  },
+  {
+    href: "/knowledge-planet",
+    cover: "/images/course4-poster-placeholder.png",
+    title: "《AI编程训练营：代码分析智能体开发》",
+    desc: "手把手带你用AI开发代码全景图分析智能体，输入GitHub链接即可自动分析项目源码。",
+    badge: "星球专属",
+    badgeFree: false,
+    tags: ["AI实战", "智能体开发", "零基础友好"],
+    meta: "300 学员",
+    type: "视频课程",
+  },
+  {
+    href: "/knowledge-planet",
+    cover: "/images/course1-poster-placeholder.png",
+    title: "《从零开始学逆向》",
+    desc: "通过精美动画和真实案例，循序渐进掌握二进制分析、汇编和调试工具。",
+    badge: "星球专属",
+    badgeFree: false,
+    tags: ["零基础入门", "动画驱动", "理论+实战"],
+    meta: "1200 学员",
+    type: "视频课程",
+  },
+  {
+    href: "/knowledge-planet",
+    cover: "/images/course2-poster-placeholder.png",
+    title: "《C/C++抓包软件开发》",
+    desc: "从零开发完整抓包软件，掌握网络协议分析与C/C++跨平台开发。",
+    badge: "星球专属",
+    badgeFree: false,
+    tags: ["全栈开发", "跨平台项目", "网络协议"],
+    meta: "800 学员",
+    type: "图文课程",
+  },
+  {
+    href: "/knowledge-planet",
+    cover: "/images/course3-poster-placeholder.png",
+    title: "《VMP逆向分析从入门到进阶》",
+    desc: "深入VMProtect虚拟化保护技术，掌握高级逆向分析技能。",
+    badge: "星球专属",
+    badgeFree: false,
+    tags: ["进阶课程", "VMP解析", "虚拟化技术"],
+    meta: "500 学员",
+    type: "视频课程",
+  },
+] as const;
+
+export const ARTICLES = [
+  {
+    href: "/articles/30c54bd6-8428-4bc0-b37e-978dc9e1e137",
+    cover:
+      "https://fastly.jsdelivr.net/gh/xuanyuanzhifeng/blog_images@main/html-video-2-20260507-1.png",
+    title:
+      "拜拜了Remotion/Hyperframes，让AI用代码做视频，5分钟生成B站UP主专业级视频！",
+    category: "人工智能",
+    date: "2026-05-06",
+    views: 558,
+  },
+  {
+    href: "/articles/dd113d0f-173e-40af-8a4e-e56a49386364",
+    cover: "https://fastly.jsdelivr.net/gh/xuanyuanzhifeng/blog_images@main/01.png",
+    title: "一句话生成完整讲解视频！揭秘 HTML 视频新功能",
+    category: "人工智能",
+    date: "2026-04-24",
+    views: 311,
+  },
+  {
+    href: "/articles/f17f7a01-3c6e-409f-98bd-708b75f401da",
+    cover:
+      "https://fastly.jsdelivr.net/gh/xuanyuanzhifeng/blog_images@main/wechat_20260420_00.jpg",
+    title: "GPT Image 2 深度体验：AI图像生成已经这么强了？",
+    category: "人工智能",
+    date: "2026-04-19",
+    views: 298,
+  },
+  {
+    href: "/articles/412f9acd-ba22-4450-be9c-ca4a766f95e7",
+    cover:
+      "https://fastly.jsdelivr.net/gh/xuanyuanzhifeng/blog_images@main/ipv8_67a4fef9f9a0.png",
+    title: "IPv8：互联网协议又要重构了？",
+    category: "计算机网络",
+    date: "2026-04-17",
+    views: 139,
+  },
+  {
+    href: "/articles/ab472371-d930-44e3-97f2-bad0e3061ee1",
+    cover:
+      "https://fastly.jsdelivr.net/gh/xuanyuanzhifeng/blog_images@main/mythos_20260413154749_6_49bc8b.png",
+    title:
+      "Anthropic造出了一个怪兽Mythos，一句提示词全自动攻破Linux root权限，网络安全行业要变天了",
+    category: "网络安全",
+    date: "2026-04-13",
+    views: 322,
+  },
+  {
+    href: "/articles/0bdfabd9-da09-4be6-844f-9d95023cf0e1",
+    cover: null,
+    title: "一早起来Vercel账单暴涨10倍，AI编程坑死我了！你们也要注意啊",
+    category: "C&C++编程",
+    date: "2026-04-07",
+    views: 316,
+  },
+] as const;
+
+export const VIDEOS = [
+  {
+    href: "https://www.bilibili.com/video/BV1t55v6DE2v",
+    cover: "/images/video-cover-1.jpg",
+    title: "Agent和Harness到底是什么？一个动画彻底搞懂！",
+    views: "12.1W",
+  },
+  {
+    href: "https://www.bilibili.com/video/BV1sWoMYUEi9",
+    cover: "/images/video-cover-2.jpg",
+    title: "MCP到底是什么，一个动画彻底搞懂！",
+    views: "20.3W",
+  },
+  {
+    href: "https://www.bilibili.com/video/BV1EXksBGEa8",
+    cover: "/images/video-cover-3.jpg",
+    title: "Agent Skills到底是什么，一个动画彻底搞懂！",
+    views: "85.6W",
+  },
+  {
+    href: "https://www.bilibili.com/video/BV1toQbBtEDg",
+    cover: "/images/video-cover-4.jpg",
+    title: "把Claude Code工作流程做成可交互动画，5分钟即可掌握Claude Code工作原理！",
+    views: "3.4W",
+  },
+  {
+    href: "https://www.bilibili.com/video/BV1veG86yEho",
+    cover: "/images/video-cover-5.jpg",
+    title: "用AI写HTML代码来做视频，不会做视频的有救了！",
+    views: "2W",
+  },
+  {
+    href: "https://www.bilibili.com/video/BV1P5k3YHEGo",
+    cover: "/images/video-cover-6.jpg",
+    title: "HTTPS真的安全吗，一个动画秒懂！",
+    views: "36.9W",
+  },
+  {
+    href: "https://www.bilibili.com/video/BV1tGHLeiEuA",
+    cover: "/images/video-cover-7.jpg",
+    title: "公司聊天软件禁止截图，怎么破？",
+    views: "40.5W",
+  },
+  {
+    href: "https://www.bilibili.com/video/BV1juzZYhEG2",
+    cover: "/images/video-cover-8.jpg",
+    title: "Linux如何调度进程？大学老师不讲的，看完动画秒懂！",
+    views: "10.4W",
+  },
+] as const;
+
+export const PROJECTS = [
+  {
+    href: "/easytshark",
+    external: false,
+    cover: "/images/image-packet-list.png",
+    title: "EasyTshark",
+    desc: "容易上手又好用的网络抓包分析软件，帮助你高效定位网络问题、分析数据包。",
+    tags: ["网络分析", "抓包工具", "协议解析"],
+  },
+  {
+    href: "https://panorama.xuanyuancode.com/",
+    external: true,
+    cover: "/images/code-panorama.png",
+    title: "代码全景图",
+    desc: "输入项目代码或仓库地址，快速生成结构全景图，帮你更直观地理解代码全貌。",
+    tags: ["代码分析", "项目结构", "可视化"],
+  },
+  {
+    href: "https://svganimate.ai",
+    external: true,
+    cover: "/images/svganimate-cover.png",
+    title: "SVG AI动画工作室",
+    desc: "使用AI创作专业的SVG动画，轻松创作知识科普内容。",
+    tags: ["SVG动画", "矢量图形", "知识科普"],
+  },
+] as const;

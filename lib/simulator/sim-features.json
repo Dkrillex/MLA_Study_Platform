@@ -1,0 +1,78 @@
+[
+  {
+    "name": "Buddy",
+    "desc": "一只住在终端里的虚拟宠物。物种和稀有度由你的账号 ID 派生。",
+    "howItWorks": "拥有精灵图、动画、语音气泡和个性特征。包含 18 种生物形态：duck、owl、cat、penguin、dragon、axolotl、capybara 等，稀有度从普通到传说。",
+    "activation": "特性标记控制，开启后在终端侧边显示一个小动画角色并响应会话。",
+    "files": [
+      "src/buddy/companion.ts",
+      "src/buddy/CompanionSprite.tsx",
+      "src/buddy/sprites.ts"
+    ]
+  },
+  {
+    "name": "Kairos",
+    "desc": "持久运行模式，在会话间整合记忆，支持自主后台行动。",
+    "howItWorks": "会话之间自动整理学到的内容，构建持久知识图谱。支持后台任务、定时动作和主动通知。",
+    "activation": "通过 CLAUDE_CODE_PROACTIVE 环境变量或 feature('KAIROS') 标记启用。",
+    "files": [
+      "src/components/kairos/",
+      "src/utils/kairos.ts"
+    ]
+  },
+  {
+    "name": "UltraPlan",
+    "desc": "使用 Opus 级模型进行超长规划，支持最多 30 分钟执行窗口。",
+    "howItWorks": "在一个独立的长时规划会话中分析复杂任务，生成详细的分步执行计划，再交由主 Agent 实施。",
+    "activation": "通过 /ultraplan 命令触发（标记门控）。",
+    "files": [
+      "src/commands/ultraplan/"
+    ]
+  },
+  {
+    "name": "Coordinator Mode",
+    "desc": "主 Agent 将任务拆解，在独立 git worktree 中并行派遣工作 Agent，汇总结果。",
+    "howItWorks": "类似 MapReduce：Coordinator 分析任务、拆分子任务、为每个子任务创建 worktree、并发派遣 sub-agent，最终合并结果。",
+    "activation": "通过 CLAUDE_CODE_COORDINATOR_MODE 环境变量启用。",
+    "files": [
+      "src/services/coordinator/"
+    ]
+  },
+  {
+    "name": "Bridge",
+    "desc": "从手机或浏览器远程控制 Claude Code，完整远程会话含权限审批界面。",
+    "howItWorks": "本地 Claude Code 进程通过 WebSocket 与 Bridge 服务器连接，Web 端提供完整的会话 UI 和工具权限审批界面。",
+    "activation": "通过 /bridge 命令或 CLAUDE_CODE_REMOTE 环境变量启用。",
+    "files": [
+      "src/bridge/",
+      "src/commands/bridge.ts"
+    ]
+  },
+  {
+    "name": "Daemon Mode",
+    "desc": "使用 --bg 标志在后台运行会话，底层使用 tmux 管理持久会话。",
+    "howItWorks": "Claude Code 以 tmux 守护进程方式运行，主进程退出后任务继续执行。支持后台会话列表、附加和监控。",
+    "activation": "启动时添加 --bg 参数，feature('DAEMON') 标记控制。",
+    "files": [
+      "src/entrypoints/daemon.ts"
+    ]
+  },
+  {
+    "name": "UDS Inbox",
+    "desc": "多个 Claude Code 会话通过 Unix 域套接字互相通信、传递消息。",
+    "howItWorks": "每个会话创建一个命名 UDS 端点，其他会话可通过 AgentTool 的 SendMessage 向其发送消息，实现进程间协作。",
+    "activation": "feature('UDS_INBOX') 标记控制，多 Agent 协作场景自动启用。",
+    "files": [
+      "src/services/inbox/"
+    ]
+  },
+  {
+    "name": "Auto-Dream",
+    "desc": "会话结束后，AI 自动回顾发生的事情，整理并组织学到的知识。",
+    "howItWorks": "会话结束时触发后台任务，AI 回顾对话历史，提取关键决策、错误模式和有用片段，写入持久记忆存储。",
+    "activation": "feature('KAIROS_DREAM') 标记控制，在 Kairos 模式下会话结束后自动触发。",
+    "files": [
+      "src/utils/dream.ts"
+    ]
+  }
+]

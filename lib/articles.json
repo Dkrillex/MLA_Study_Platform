@@ -1,0 +1,659 @@
+[
+  {
+    "uuid": "30c54bd6-8428-4bc0-b37e-978dc9e1e137",
+    "title": "拜拜了Remotion/Hyperframes，让AI用代码做视频，5分钟生成B站UP主专业级视频！",
+    "category": "人工智能",
+    "categoryId": "artificial-intelligence",
+    "date": "2026-05-06",
+    "views": 965,
+    "cover": "https://fastly.jsdelivr.net/gh/xuanyuanzhifeng/blog_images@main/html-video-2-20260507-1.png"
+  },
+  {
+    "uuid": "dd113d0f-173e-40af-8a4e-e56a49386364",
+    "title": "一句话生成完整讲解视频！揭秘 HTML 视频新功能",
+    "category": "人工智能",
+    "categoryId": "artificial-intelligence",
+    "date": "2026-04-24",
+    "views": 500,
+    "cover": "https://fastly.jsdelivr.net/gh/xuanyuanzhifeng/blog_images@main/01.png"
+  },
+  {
+    "uuid": "f17f7a01-3c6e-409f-98bd-708b75f401da",
+    "title": "GPT Image 2 深度体验：AI图像生成已经这么强了？",
+    "category": "人工智能",
+    "categoryId": "artificial-intelligence",
+    "date": "2026-04-19",
+    "views": 475,
+    "cover": "https://fastly.jsdelivr.net/gh/xuanyuanzhifeng/blog_images@main/wechat_20260420_00.jpg"
+  },
+  {
+    "uuid": "e8970761916f48419f227ece79758711",
+    "title": "我做了一个Claude Code模拟器，可视化呈现与AI的每一步交互！",
+    "category": "人工智能",
+    "categoryId": "artificial-intelligence",
+    "date": "2026-04-06",
+    "views": 1233,
+    "cover": null
+  },
+  {
+    "uuid": "9348f947-b249-4051-b230-3e0c6aeef5c9",
+    "title": "10分钟快速速通Claude Code泄露源码核心架构，里面居然藏了一个脏话彩蛋！",
+    "category": "人工智能",
+    "categoryId": "artificial-intelligence",
+    "date": "2026-04-01",
+    "views": 1222,
+    "cover": null
+  },
+  {
+    "uuid": "0adb77f2-164a-4fb0-a9e1-33a5e14629f8",
+    "title": "刚刚，ClaudeCode源码疑似泄露！",
+    "category": "人工智能",
+    "categoryId": "artificial-intelligence",
+    "date": "2026-03-31",
+    "views": 1717,
+    "cover": null
+  },
+  {
+    "uuid": "ee4edf5c-d9b4-4942-bdfd-0ecc5063f1f5",
+    "title": "继Vibe Coding之后，Harness又火了，这是个啥？求求AI圈的人别造新词了！",
+    "category": "人工智能",
+    "categoryId": "artificial-intelligence",
+    "date": "2026-03-30",
+    "views": 579,
+    "cover": null
+  },
+  {
+    "uuid": "71341bf4-cf29-45af-8417-dddb59215d67",
+    "title": "Claude又又又更新了，它操作我电脑的样子，快把我急死了！",
+    "category": "人工智能",
+    "categoryId": "artificial-intelligence",
+    "date": "2026-03-24",
+    "views": 399,
+    "cover": null
+  },
+  {
+    "uuid": "9fefdd25-e881-43bb-88d5-9561512ef58f",
+    "title": "OpenClaw不是技术革命，而是一场流量狂欢",
+    "category": "人工智能",
+    "categoryId": "artificial-intelligence",
+    "date": "2026-03-24",
+    "views": 257,
+    "cover": null
+  },
+  {
+    "uuid": "bfd89749-a745-4768-ac11-7c3caedfdb52",
+    "title": "手把手带你用AI开发一个代码全景图分析智能体，一键分析GitHub项目！",
+    "category": "人工智能",
+    "categoryId": "artificial-intelligence",
+    "date": "2026-03-23",
+    "views": 320,
+    "cover": null
+  },
+  {
+    "uuid": "0028d3b6-d94e-45f9-a5de-9d6b71146530",
+    "title": "Gemini3现在能做这种地图轨迹动画了，免费就能体验！",
+    "category": "人工智能",
+    "categoryId": "artificial-intelligence",
+    "date": "2026-01-19",
+    "views": 455,
+    "cover": null
+  },
+  {
+    "uuid": "295cb827-2cb9-4731-909e-c8217e3eeac7",
+    "title": "Gemini3的这个隐藏功能，比编程更香！你一定会爱上的！",
+    "category": "人工智能",
+    "categoryId": "artificial-intelligence",
+    "date": "2026-01-19",
+    "views": 250,
+    "cover": null
+  },
+  {
+    "uuid": "c0d35f24-5491-4c2a-b56c-77df4506f477",
+    "title": "什么是Agent Skills，一个动画彻底搞懂！",
+    "category": "人工智能",
+    "categoryId": "artificial-intelligence",
+    "date": "2026-01-19",
+    "views": 454,
+    "cover": null
+  },
+  {
+    "uuid": "1d263d70-8099-4e78-a2d1-6798fdc58857",
+    "title": "彻底去除AI编程AI味儿，三种方法让你的网站原地升天！",
+    "category": "人工智能",
+    "categoryId": "artificial-intelligence",
+    "date": "2026-01-19",
+    "views": 771,
+    "cover": null
+  },
+  {
+    "uuid": "f7ca6dda-ed70-427e-949b-2e16a869247f",
+    "title": "一句话生成带交互的知识科普动画，一键下载无限放大，演示讲解可太方便了！",
+    "category": "人工智能",
+    "categoryId": "artificial-intelligence",
+    "date": "2026-01-19",
+    "views": 288,
+    "cover": null
+  },
+  {
+    "uuid": "d511ad73-f4d3-4b23-ae9e-1ffa02a20841",
+    "title": "AI编程带给程序员的危与机",
+    "category": "人工智能",
+    "categoryId": "artificial-intelligence",
+    "date": "2025-10-07",
+    "views": 460,
+    "cover": null
+  },
+  {
+    "uuid": "fd60f967-283d-4877-a459-1deb2ca65cfe",
+    "title": "Claude Code不只可以编程，项目画图也是一绝，被惊艳到了！",
+    "category": "人工智能",
+    "categoryId": "artificial-intelligence",
+    "date": "2025-09-29",
+    "views": 625,
+    "cover": null
+  },
+  {
+    "uuid": "8973a051-e1cc-77bf-09c2-6ada5ff3e985",
+    "title": "用ClaudeCode做AI编程必看小技巧",
+    "category": "人工智能",
+    "categoryId": "artificial-intelligence",
+    "date": "2025-09-27",
+    "views": 579,
+    "cover": null
+  },
+  {
+    "uuid": "fcd5f5f5-2845-a0a9-61a0-903c1a771998",
+    "title": "我做了一个自动检测抄袭搬运的Agent！",
+    "category": "人工智能",
+    "categoryId": "artificial-intelligence",
+    "date": "2025-09-27",
+    "views": 577,
+    "cover": null
+  },
+  {
+    "uuid": "f897c1c5-5c11-e79e-1dc5-9956e5b459a5",
+    "title": "什么是MCP，一个动画看完就懂了！",
+    "category": "人工智能",
+    "categoryId": "artificial-intelligence",
+    "date": "2025-09-27",
+    "views": 569,
+    "cover": null
+  },
+  {
+    "uuid": "0bdfabd9-da09-4be6-844f-9d95023cf0e1",
+    "title": "一早起来Vercel账单暴涨10倍，AI编程坑死我了！你们也要注意啊",
+    "category": "C&C++编程",
+    "categoryId": "cpp",
+    "date": "2026-04-07",
+    "views": 401,
+    "cover": null
+  },
+  {
+    "uuid": "7a7a349f-1db9-4664-8cb0-c005c73f5acd",
+    "title": "超过30000用户下载，我的抓包软件EasyTshark正式开源啦！",
+    "category": "C&C++编程",
+    "categoryId": "cpp",
+    "date": "2026-03-25",
+    "views": 332,
+    "cover": null
+  },
+  {
+    "uuid": "471afbb5-7d3b-40fe-99c8-09cfe78072c1",
+    "title": "2小时快速入门C语言编程",
+    "category": "C&C++编程",
+    "categoryId": "cpp",
+    "date": "2025-10-03",
+    "views": 789,
+    "cover": null
+  },
+  {
+    "uuid": "2b59b1c4-38f7-42d7-b9ea-7c1f5f802415",
+    "title": "4小时快速入门C++编程",
+    "category": "C&C++编程",
+    "categoryId": "cpp",
+    "date": "2025-10-03",
+    "views": 639,
+    "cover": null
+  },
+  {
+    "uuid": "2309b4be-dce2-4275-a344-0103ece82984",
+    "title": "Wireshark蓝屏，差点发现0day漏洞！",
+    "category": "C&C++编程",
+    "categoryId": "cpp",
+    "date": "2025-09-29",
+    "views": 479,
+    "cover": null
+  },
+  {
+    "uuid": "3075e94f-a42d-4e2e-849f-9eadba2a9d60",
+    "title": "一张图看懂C++后端开发学习路线",
+    "category": "C&C++编程",
+    "categoryId": "cpp",
+    "date": "2025-09-29",
+    "views": 383,
+    "cover": null
+  },
+  {
+    "uuid": "10599e54-a850-4638-90f8-c6ef19141221",
+    "title": "一个非常好用的在线汇编学习网站！",
+    "category": "C&C++编程",
+    "categoryId": "cpp",
+    "date": "2025-09-29",
+    "views": 489,
+    "cover": null
+  },
+  {
+    "uuid": "680d45a9-1bce-a33a-932f-cd4a0afe401f",
+    "title": "抖音C++面经分享，你能抗住几道题？",
+    "category": "C&C++编程",
+    "categoryId": "cpp",
+    "date": "2025-09-27",
+    "views": 393,
+    "cover": null
+  },
+  {
+    "uuid": "79074d18-9115-0325-3ce0-46ef62bccb37",
+    "title": "一道华为C语言面试题，很多人都栽了！",
+    "category": "C&C++编程",
+    "categoryId": "cpp",
+    "date": "2025-09-27",
+    "views": 405,
+    "cover": null
+  },
+  {
+    "uuid": "cd7193fd-eabe-6486-9ca7-671a6f70a902",
+    "title": "一文搞懂C++异常处理详细过程",
+    "category": "C&C++编程",
+    "categoryId": "cpp",
+    "date": "2025-09-27",
+    "views": 376,
+    "cover": null
+  },
+  {
+    "uuid": "74ac6487-1d0c-46ad-b843-bb4899451e79",
+    "title": "C语言的入口函数难道不是main？揭开真相！",
+    "category": "C&C++",
+    "categoryId": "cpp",
+    "date": "2025-09-27",
+    "views": 398,
+    "cover": null
+  },
+  {
+    "uuid": "9b74822f-01b2-6caf-1702-e699dd2a95ed",
+    "title": "C语言指针释放后仍然使用会发生什么",
+    "category": "C&C++编程",
+    "categoryId": "cpp",
+    "date": "2025-09-27",
+    "views": 369,
+    "cover": null
+  },
+  {
+    "uuid": "35f78ef7-c1ea-4a50-a563-bb573fe8d137",
+    "title": "一文搞懂Windows软件调试底层原理",
+    "category": "操作系统",
+    "categoryId": "operate-system",
+    "date": "2025-10-02",
+    "views": 629,
+    "cover": null
+  },
+  {
+    "uuid": "26a8cd25-9237-4397-94fa-0ca744bc1305",
+    "title": "计算机死机的时候，它在干嘛？",
+    "category": "操作系统",
+    "categoryId": "operate-system",
+    "date": "2025-09-29",
+    "views": 427,
+    "cover": null
+  },
+  {
+    "uuid": "eb186683-5c58-13f6-3422-3099776c146f",
+    "title": "VMware、KVM、Docker这些虚拟化技术的原理和区别是什么？一文搞懂！",
+    "category": "操作系统",
+    "categoryId": "operate-system",
+    "date": "2025-09-27",
+    "views": 561,
+    "cover": null
+  },
+  {
+    "uuid": "6465d098-d0ed-16c0-c288-7c6ac1e71e4b",
+    "title": "一行代码，揭开CPU运行的基本原理",
+    "category": "操作系统",
+    "categoryId": "operate-system",
+    "date": "2025-09-27",
+    "views": 455,
+    "cover": null
+  },
+  {
+    "uuid": "617f7077-d0e2-b037-dcf4-ecf1af6388cd",
+    "title": "什么是内存映射文件？一个故事搞懂！",
+    "category": "操作系统",
+    "categoryId": "operate-system",
+    "date": "2025-09-27",
+    "views": 364,
+    "cover": null
+  },
+  {
+    "uuid": "9f6c83da-6bfc-1541-0c7c-c24e6eba59a9",
+    "title": "到底什么叫做进入内核态？",
+    "category": "操作系统",
+    "categoryId": "operate-system",
+    "date": "2025-09-27",
+    "views": 370,
+    "cover": null
+  },
+  {
+    "uuid": "f8754012-dfa3-381a-992a-f7f78f238483",
+    "title": "原来操作系统是这么一回事儿！",
+    "category": "操作系统",
+    "categoryId": "operate-system",
+    "date": "2025-09-27",
+    "views": 325,
+    "cover": null
+  },
+  {
+    "uuid": "90714d68-49cd-ebc3-58f3-33d52ee948a0",
+    "title": "现代操作系统还在使用分段内存管理吗？",
+    "category": "操作系统",
+    "categoryId": "operate-system",
+    "date": "2025-09-27",
+    "views": 324,
+    "cover": null
+  },
+  {
+    "uuid": "52b31a08-fb5b-1ea2-104c-9ee581b0eaff",
+    "title": "计算机的本质是轮询吗？",
+    "category": "操作系统",
+    "categoryId": "operate-system",
+    "date": "2025-09-27",
+    "views": 333,
+    "cover": null
+  },
+  {
+    "uuid": "36fefe2d-4553-9157-9518-91081deba358",
+    "title": "调试器是如何工作的，原理是什么？",
+    "category": "操作系统",
+    "categoryId": "operate-system",
+    "date": "2025-09-27",
+    "views": 351,
+    "cover": null
+  },
+  {
+    "uuid": "90c3c16b-d0a3-4595-95a6-d1bf7944b8b9",
+    "title": "如何学习逆向分析技术？",
+    "category": "逆向工程",
+    "categoryId": "reverse-engineering",
+    "date": "2025-09-29",
+    "views": 679,
+    "cover": null
+  },
+  {
+    "uuid": "8654c630-739c-a4a8-dde3-38ea80c21b50",
+    "title": "VMP虚拟化保护技术原理",
+    "category": "逆向工程",
+    "categoryId": "reverse-engineering",
+    "date": "2025-09-27",
+    "views": 947,
+    "cover": null
+  },
+  {
+    "uuid": "781510c4-33ac-ef1e-7c81-a9b9da1cfb33",
+    "title": "VMP逆向分析入门与进阶",
+    "category": "逆向工程",
+    "categoryId": "reverse-engineering",
+    "date": "2025-09-27",
+    "views": 987,
+    "cover": null
+  },
+  {
+    "uuid": "7c5b3a4d-b2b6-3601-c9cb-f7fbcb1b63bb",
+    "title": "Windows WIFI内核级漏洞CVE-2024-30078",
+    "category": "逆向工程",
+    "categoryId": "reverse-engineering",
+    "date": "2025-09-27",
+    "views": 354,
+    "cover": null
+  },
+  {
+    "uuid": "66034023-3d59-3a3f-6d3a-5eb5efba59ae",
+    "title": "一道很有意思的CTF逆向题目！",
+    "category": "逆向工程",
+    "categoryId": "reverse-engineering",
+    "date": "2025-09-27",
+    "views": 340,
+    "cover": null
+  },
+  {
+    "uuid": "5ea10bad-03c1-56de-6b82-168a09accc81",
+    "title": "编译器抽风了？一个诡异的问题探究",
+    "category": "逆向工程",
+    "categoryId": "reverse-engineering",
+    "date": "2025-09-27",
+    "views": 396,
+    "cover": null
+  },
+  {
+    "uuid": "ab472371-d930-44e3-97f2-bad0e3061ee1",
+    "title": "Anthropic造出了一个怪兽Mythos，一句提示词全自动攻破Linux root权限，网络安全行业要变天了",
+    "category": "网络安全",
+    "categoryId": "network-security",
+    "date": "2026-04-13",
+    "views": 420,
+    "cover": null
+  },
+  {
+    "uuid": "e8acfe8c-9350-48ca-bd13-84ff4ae70bdb",
+    "title": "Google Hacking——搜索引擎变黑客工具",
+    "category": "网络安全",
+    "categoryId": "network-security",
+    "date": "2025-09-29",
+    "views": 513,
+    "cover": null
+  },
+  {
+    "uuid": "3a34a149-a7e8-4f9d-8934-6b268b53dce2",
+    "title": "如何开发一款安全软件？",
+    "category": "网络安全",
+    "categoryId": "network-security",
+    "date": "2025-09-29",
+    "views": 411,
+    "cover": null
+  },
+  {
+    "uuid": "f6a3e995-4b0d-4ee3-9fb3-fe31a068d756",
+    "title": "公司软件不让截图？一招破解它！",
+    "category": "网络安全",
+    "categoryId": "network-security",
+    "date": "2025-09-28",
+    "views": 438,
+    "cover": null
+  },
+  {
+    "uuid": "46c5e7b0-f50a-328b-5a9f-e7111421e020",
+    "title": "虚拟机里面点击一个链接，物理机被黑了，如何做到的？",
+    "category": "网络安全",
+    "categoryId": "network-security",
+    "date": "2025-09-27",
+    "views": 340,
+    "cover": null
+  },
+  {
+    "uuid": "41c1a0d4-fd86-1664-b9da-30ec9f26ba1c",
+    "title": "核弹级漏洞log4j到底咋回事，一文看懂！",
+    "category": "网络安全",
+    "categoryId": "network-security",
+    "date": "2025-09-27",
+    "views": 359,
+    "cover": null
+  },
+  {
+    "uuid": "eb4b7204-2fa6-1254-a208-133a475ef992",
+    "title": "网络安全开源项目推荐",
+    "category": "网络安全",
+    "categoryId": "network-security",
+    "date": "2025-09-27",
+    "views": 595,
+    "cover": null
+  },
+  {
+    "uuid": "c742dd5c-686c-76d4-2a70-48ceaf76c619",
+    "title": "CPU居然隐藏了这么多不为人知的指令？",
+    "category": "网络安全",
+    "categoryId": "network-security",
+    "date": "2025-09-27",
+    "views": 322,
+    "cover": null
+  },
+  {
+    "uuid": "412f9acd-ba22-4450-be9c-ca4a766f95e7",
+    "title": "IPv8：互联网协议又要重构了？",
+    "category": "计算机网络",
+    "categoryId": "computer-network",
+    "date": "2026-04-17",
+    "views": 221,
+    "cover": "https://fastly.jsdelivr.net/gh/xuanyuanzhifeng/blog_images@main/ipv8_67a4fef9f9a0.png"
+  },
+  {
+    "uuid": "51b615ad-1031-438f-9261-fdba57260a10",
+    "title": "网站是如何做到不让直接用IP地址访问的？",
+    "category": "计算机网络",
+    "categoryId": "computer-network",
+    "date": "2025-09-29",
+    "views": 499,
+    "cover": null
+  },
+  {
+    "uuid": "e759eb37-ef82-43f0-b204-8486ddf87124",
+    "title": "手动编程发送数据包，真的很刑！",
+    "category": "计算机网络",
+    "categoryId": "computer-network",
+    "date": "2025-09-29",
+    "views": 365,
+    "cover": null
+  },
+  {
+    "uuid": "9fed9fd4-7075-48b0-a9a3-f9246582dcba",
+    "title": "你以为HTTPS加密，就没人能发现你访问了XXXXHub吗？",
+    "category": "计算机网络",
+    "categoryId": "computer-network",
+    "date": "2025-09-29",
+    "views": 458,
+    "cover": null
+  },
+  {
+    "uuid": "d5c7b4f7-2dd7-4c1c-96c0-51ba5ae7c712",
+    "title": "帮群友远程排查问题，居然有意外收获！",
+    "category": "计算机网络",
+    "categoryId": "computer-network",
+    "date": "2025-09-29",
+    "views": 438,
+    "cover": null
+  },
+  {
+    "uuid": "63243c1b-a517-0356-388a-55a92d926ebc",
+    "title": "EasyTshark发布啦！",
+    "category": "计算机网络",
+    "categoryId": "computer-network",
+    "date": "2025-09-27",
+    "views": 733,
+    "cover": null
+  },
+  {
+    "uuid": "07ddac8e-2dfd-0cc7-b536-6d4dfae8f59d",
+    "title": "TCP三次握手，如果只握手两次，会发生什么？",
+    "category": "计算机网络",
+    "categoryId": "computer-network",
+    "date": "2025-09-27",
+    "views": 389,
+    "cover": null
+  },
+  {
+    "uuid": "25c6b299-8514-7325-10a7-e325ac715ce8",
+    "title": "如果美国封禁根服务器，俄罗斯会从互联网消失吗？",
+    "category": "计算机网络",
+    "categoryId": "computer-network",
+    "date": "2025-09-27",
+    "views": 340,
+    "cover": null
+  },
+  {
+    "uuid": "5e27b07d-eea4-e201-e1b3-7663f90fa805",
+    "title": "给你一个IP，如何知道背后是Windows还是Linux？",
+    "category": "计算机网络",
+    "categoryId": "computer-network",
+    "date": "2025-09-27",
+    "views": 395,
+    "cover": null
+  },
+  {
+    "uuid": "aa47cd8e-454a-6554-650b-c3a2a9d9db34",
+    "title": "网络抓包三款软件，到底该选哪一个！",
+    "category": "计算机网络",
+    "categoryId": "computer-network",
+    "date": "2025-09-27",
+    "views": 485,
+    "cover": null
+  },
+  {
+    "uuid": "9a7cb2aa-12c6-4156-b51f-e2bfcc117544",
+    "title": "我发现很多人学AI编程却连Google账号都没有，这可比OpenClaw有用多了！",
+    "category": "学习路线",
+    "categoryId": "learning-route",
+    "date": "2026-03-23",
+    "views": 343,
+    "cover": null
+  },
+  {
+    "uuid": "3f1230ba-4d51-4c69-b55c-76fd8bf481be",
+    "title": "C++后端已经不行了吗？",
+    "category": "学习路线",
+    "categoryId": "learning-route",
+    "date": "2025-09-29",
+    "views": 343,
+    "cover": null
+  },
+  {
+    "uuid": "5d1dab9c-8976-4806-95d0-3c81d95f0a4c",
+    "title": "一张图看懂网络渗透学习路线",
+    "category": "学习路线",
+    "categoryId": "learning-route",
+    "date": "2025-09-29",
+    "views": 460,
+    "cover": null
+  },
+  {
+    "uuid": "afdeb89c-b960-0e31-0b5c-fbac2b309c22",
+    "title": "想做程序员，该选择什么编程语言？",
+    "category": "学习路线",
+    "categoryId": "learning-route",
+    "date": "2025-09-27",
+    "views": 358,
+    "cover": null
+  },
+  {
+    "uuid": "43f304b5-da93-7873-a08e-ec9dc92dc6e9",
+    "title": "安全和研发路线，我该选哪个？",
+    "category": "学习路线",
+    "categoryId": "learning-route",
+    "date": "2025-09-27",
+    "views": 328,
+    "cover": null
+  },
+  {
+    "uuid": "d383768c-a62a-1790-78b4-2f54265e6579",
+    "title": "C++后端开发到底怎么学习？最强攻略告诉你！",
+    "category": "学习路线",
+    "categoryId": "learning-route",
+    "date": "2025-09-27",
+    "views": 314,
+    "cover": null
+  },
+  {
+    "uuid": "023384e5-cddd-65e3-22a6-736e7e6cc366",
+    "title": "网安大一学生迷茫了，怎么办？",
+    "category": "学习路线",
+    "categoryId": "learning-route",
+    "date": "2025-09-27",
+    "views": 375,
+    "cover": null
+  }
+]

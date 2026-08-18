@@ -1,0 +1,527 @@
+{
+  "categories": [
+    {
+      "category": "设置 & 配置",
+      "commands": [
+        {
+          "name": "/init",
+          "experimental": false,
+          "summary": "用一个 `CLAUDE.md` 指南初始化当前项目；开启交互模式时还会带你配置 skills、hooks 和个人记忆文件。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/login",
+          "experimental": false,
+          "summary": "登录你的 Anthropic 账号。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/logout",
+          "experimental": false,
+          "summary": "退出当前 Anthropic 账号。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/config",
+          "experimental": false,
+          "summary": "打开设置界面，调整主题、模型、输出风格和其他偏好。别名是 `/settings`。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/permissions",
+          "experimental": false,
+          "summary": "管理工具权限的 allow、ask 和 deny 规则，并可查看最近的自动模式拒绝记录。别名是 `/allowed-tools`。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/model",
+          "experimental": false,
+          "summary": "选择或切换 AI 模型；对支持的模型，还能用左右方向键进一步调节 effort 级别。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/theme",
+          "experimental": false,
+          "summary": "切换颜色主题，包含明暗两套、色盲友好主题以及使用终端调色板的 ANSI 主题。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/terminal-setup",
+          "experimental": false,
+          "summary": "配置 Shift+Enter 等终端快捷键，仅在需要这类配置的终端中显示。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/doctor",
+          "experimental": false,
+          "summary": "诊断并验证 Claude Code 的安装状态和设置是否正常。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/onboarding",
+          "experimental": false
+        },
+        {
+          "name": "/mcp",
+          "experimental": false,
+          "summary": "管理 MCP 服务器连接和 OAuth 认证。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/hooks",
+          "experimental": false,
+          "summary": "查看工具事件相关的 Hook 配置。",
+          "source": "Claude 官方命令文档"
+        }
+      ]
+    },
+    {
+      "category": "日常工作流",
+      "commands": [
+        {
+          "name": "/compact",
+          "experimental": false,
+          "summary": "压缩当前对话，并可附带额外说明来指定压缩重点。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/memory",
+          "experimental": false,
+          "summary": "编辑 `CLAUDE.md` 记忆文件、开启或关闭 auto-memory，并查看自动记忆条目。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/context",
+          "experimental": false,
+          "summary": "把当前上下文使用情况可视化成彩色网格，并提示上下文过重工具、记忆膨胀和容量风险。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/plan",
+          "experimental": false,
+          "summary": "直接从提示栏进入 plan mode，也可以顺便带上一段任务描述，立即开始规划。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/resume",
+          "experimental": false,
+          "summary": "按会话 ID、名称恢复旧对话，或直接打开会话选择器。别名是 `/continue`。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/session",
+          "experimental": false
+        },
+        {
+          "name": "/files",
+          "experimental": false
+        },
+        {
+          "name": "/add-dir",
+          "experimental": false,
+          "summary": "为当前会话新增一个可访问的工作目录，让 Claude Code 在本轮中读取那个路径下的文件。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/copy",
+          "experimental": false,
+          "summary": "复制最近一次助手回复；也可以传数字参数复制倒数第 N 条回复，必要时还能选择单独代码块。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/export",
+          "experimental": false,
+          "summary": "把当前对话导出为纯文本；可直接写入文件，也可先打开对话框选择复制或保存。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/summary",
+          "experimental": false
+        },
+        {
+          "name": "/clear",
+          "experimental": false,
+          "summary": "清空当前会话历史并释放上下文。别名有 `/reset` 和 `/new`。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/brief",
+          "experimental": false
+        },
+        {
+          "name": "/output-style",
+          "experimental": true
+        },
+        {
+          "name": "/color",
+          "experimental": false,
+          "summary": "设置当前会话提示栏颜色，可选多种颜色，也可以用 `default` 恢复默认。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/vim",
+          "experimental": false,
+          "summary": "在 Vim 编辑模式和普通编辑模式之间切换。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/keybindings",
+          "experimental": false,
+          "summary": "打开或创建你的按键绑定配置文件。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/skills",
+          "experimental": false,
+          "summary": "列出当前可用的 Skills。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/tasks",
+          "experimental": false
+        },
+        {
+          "name": "/agents",
+          "experimental": false,
+          "summary": "管理 Agent 配置，查看或调整 Claude Code 可用的代理角色和协作单元。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/fast",
+          "experimental": false,
+          "summary": "打开或关闭 fast mode。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/effort",
+          "experimental": false,
+          "summary": "设置模型的 effort 级别，可选 `low`、`medium`、`high`、`max` 和 `auto`，且会立即生效。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/extra-usage",
+          "experimental": false,
+          "summary": "配置额外使用额度，让你在命中速率限制后仍能继续工作。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/rate-limit-options",
+          "experimental": false
+        }
+      ]
+    },
+    {
+      "category": "代码审查 & Git",
+      "commands": [
+        {
+          "name": "/review",
+          "experimental": false,
+          "summary": "这个内置命令已被弃用；官方建议安装 `code-review` 插件来替代。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/commit",
+          "experimental": false
+        },
+        {
+          "name": "/commit-push-pr",
+          "experimental": false
+        },
+        {
+          "name": "/diff",
+          "experimental": false,
+          "summary": "打开交互式 diff 查看器，浏览未提交改动以及每一轮 Claude 产生的差异。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/pr_comments",
+          "experimental": false,
+          "summary": "获取并显示 GitHub Pull Request 的评论；如果当前分支能自动识别 PR，也可以直接拉取。",
+          "source": "Claude 官方命令文档（`/pr-comments`）"
+        },
+        {
+          "name": "/branch",
+          "experimental": false,
+          "summary": "从当前对话节点创建一个新的会话分支。别名是 `/fork`。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/issue",
+          "experimental": false
+        },
+        {
+          "name": "/security-review",
+          "experimental": false,
+          "summary": "分析当前分支待提交改动中的安全风险，重点检查注入、鉴权和数据暴露问题。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/autofix-pr",
+          "experimental": true
+        },
+        {
+          "name": "/share",
+          "experimental": false
+        },
+        {
+          "name": "/install-github-app",
+          "experimental": true,
+          "summary": "为某个仓库安装 Claude GitHub Actions 应用，并引导你完成仓库选择和集成配置。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/install-slack-app",
+          "experimental": true,
+          "summary": "安装 Claude Slack 应用，并打开浏览器完成 OAuth 授权流程。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/tag",
+          "experimental": false
+        }
+      ]
+    },
+    {
+      "category": "调试 & 诊断",
+      "commands": [
+        {
+          "name": "/status",
+          "experimental": false,
+          "summary": "打开设置界面的状态页，显示版本、模型、账号和连接状态，并且在 Claude 正在回复时也可打开。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/stats",
+          "experimental": false,
+          "summary": "可视化展示每日使用情况、会话历史、连续使用天数和模型偏好。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/cost",
+          "experimental": false,
+          "summary": "显示 token 使用统计和成本信息。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/usage",
+          "experimental": false,
+          "summary": "显示套餐使用上限和当前速率限制状态。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/version",
+          "experimental": false
+        },
+        {
+          "name": "/feedback",
+          "experimental": false,
+          "summary": "提交关于 Claude Code 的反馈。别名是 `/bug`。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/think-back",
+          "experimental": false
+        },
+        {
+          "name": "/thinkback-play",
+          "experimental": false
+        },
+        {
+          "name": "/rewind",
+          "experimental": false,
+          "summary": "把对话和代码回退到之前的某个时间点，或从某条消息开始做总结。别名是 `/checkpoint`。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/ctx_viz",
+          "experimental": false
+        },
+        {
+          "name": "/debug-tool-call",
+          "experimental": false
+        },
+        {
+          "name": "/perf-issue",
+          "experimental": false
+        },
+        {
+          "name": "/heapdump",
+          "experimental": false
+        },
+        {
+          "name": "/ant-trace",
+          "experimental": false
+        },
+        {
+          "name": "/backfill-sessions",
+          "experimental": true
+        },
+        {
+          "name": "/break-cache",
+          "experimental": true
+        },
+        {
+          "name": "/bridge-kick",
+          "experimental": true
+        },
+        {
+          "name": "/mock-limits",
+          "experimental": true
+        },
+        {
+          "name": "/oauth-refresh",
+          "experimental": false
+        },
+        {
+          "name": "/reset-limits",
+          "experimental": true
+        },
+        {
+          "name": "/env",
+          "experimental": false
+        },
+        {
+          "name": "/bughunter",
+          "experimental": true
+        },
+        {
+          "name": "/passes",
+          "experimental": true,
+          "summary": "给朋友分享一周免费的 Claude Code 试用，仅对符合资格的账号可见。",
+          "source": "Claude 官方命令文档"
+        }
+      ]
+    },
+    {
+      "category": "高级 & 实验性",
+      "commands": [
+        {
+          "name": "/advisor",
+          "experimental": false
+        },
+        {
+          "name": "/ultraplan",
+          "experimental": true
+        },
+        {
+          "name": "/remote-control",
+          "experimental": true,
+          "summary": "把当前会话开放给 claude.ai 远程控制。别名是 `/rc`。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/teleport",
+          "experimental": false
+        },
+        {
+          "name": "/voice",
+          "experimental": true,
+          "summary": "打开或关闭按住说话的语音听写，需要 Claude.ai 账号。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/desktop",
+          "experimental": true,
+          "summary": "把当前会话继续到 Claude Code Desktop 应用中，仅在 macOS 和 Windows 可用。别名是 `/app`。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/chrome",
+          "experimental": true,
+          "summary": "配置 Claude in Chrome 相关设置。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/mobile",
+          "experimental": true,
+          "summary": "显示二维码，帮助你下载 Claude 移动端应用。别名有 `/ios` 和 `/android`。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/sandbox",
+          "experimental": false,
+          "summary": "切换 sandbox 模式，仅在支持的平台上可用。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/plugin",
+          "experimental": false,
+          "summary": "管理 Claude Code 插件。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/reload-plugins",
+          "experimental": false,
+          "summary": "重新加载所有已激活插件，无需重启即可应用待生效修改，并报告各组件的重载结果。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/web-setup",
+          "experimental": false
+        },
+        {
+          "name": "/remote-env",
+          "experimental": false,
+          "summary": "配置通过 `--remote` 启动的 Web 会话默认使用的远程环境。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/ide",
+          "experimental": false,
+          "summary": "管理 IDE 集成并查看当前集成状态。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/stickers",
+          "experimental": true
+        },
+        {
+          "name": "/good-claude",
+          "experimental": false
+        },
+        {
+          "name": "/btw",
+          "experimental": false,
+          "summary": "提出一个不会加入主对话上下文的快速旁支问题，适合临时确认小问题。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/upgrade",
+          "experimental": false,
+          "summary": "打开升级页面，把当前计划切换到更高档位。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/release-notes",
+          "experimental": false,
+          "summary": "查看完整更新日志，最新版本会显示在最靠近输入区域的位置。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/rename",
+          "experimental": false,
+          "summary": "重命名当前会话，并在提示栏显示这个名字；不传名字时会自动根据对话历史生成。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/privacy-settings",
+          "experimental": false,
+          "summary": "查看并更新隐私设置，仅对 Pro 和 Max 用户可用。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/help",
+          "experimental": false,
+          "summary": "显示帮助信息和可用命令列表。",
+          "source": "Claude 官方命令文档"
+        },
+        {
+          "name": "/exit",
+          "experimental": false,
+          "summary": "退出 CLI，会话结束。别名是 `/quit`。",
+          "source": "Claude 官方命令文档"
+        }
+      ]
+    }
+  ]
+}

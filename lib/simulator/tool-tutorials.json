@@ -1,0 +1,210 @@
+{
+  "FileRead": {
+    "summary": "按路径读取文件内容，是 Claude Code 理解代码上下文的基础入口。它支持分段读取、范围限制和多种文件类型处理，避免模型在一开始就把整个仓库一次性读爆。",
+    "href": "/learn-claude-code/tutorials/ct3"
+  },
+  "FileEdit": {
+    "summary": "在现有文件上做精确修改，适合局部重构、补丁式修复和按上下文替换。它不是盲写整文件，而是围绕差异编辑来降低误改风险。",
+    "href": "/learn-claude-code/tutorials/ct4"
+  },
+  "FileWrite": {
+    "summary": "用于创建新文件或整体重写文件，适合生成初稿、落地新模块或大幅重构后的结果输出。它通常和 Read、Edit 形成完整的文件操作链路。",
+    "href": "/learn-claude-code/tutorials/ct5"
+  },
+  "Glob": {
+    "summary": "按文件名和路径模式批量查找文件，帮助 Claude Code 先缩小搜索范围，再决定读哪些文件。它适合做代码定位，不负责读取具体内容。",
+    "href": "/learn-claude-code/tutorials/ct6"
+  },
+  "Grep": {
+    "summary": "按文本内容做跨文件搜索，用来找符号、报错、配置项和调用链入口。它是 Claude Code 在大仓库里快速建立线索图的关键工具之一。",
+    "href": "/learn-claude-code/tutorials/ct7"
+  },
+  "NotebookEdit": {
+    "summary": "专门面向 Jupyter Notebook 的编辑工具，能理解 Notebook 的单元结构，而不是把 `.ipynb` 当成一大坨 JSON 直接硬改。",
+    "href": "/learn-claude-code/tutorials/ct8"
+  },
+  "Bash": {
+    "summary": "执行 shell 命令，把 Claude Code 真正接到本地开发环境里。测试、构建、Git、脚本、服务启动这些工程动作，基本都要靠它落地。",
+    "href": "/learn-claude-code/tutorials/ct2"
+  },
+  "PowerShell": {
+    "summary": "Windows 环境下的命令执行器，定位上相当于 Bash 的 PowerShell 版本。它同样带有权限、安全和命令语义判断，不是简单裸跑命令行。",
+    "href": "/learn-claude-code/tutorials/cc6"
+  },
+  "REPL": {
+    "summary": "给交互式代码执行或语言运行时场景提供一个受控入口，适合做短程试验、表达式验证和小范围运行结果确认。",
+    "href": "/learn-claude-code/tutorials/cc6"
+  },
+  "WebBrowser": {
+    "summary": "面向浏览器级网页浏览的实验性工具，目标不是只抓 HTML，而是让 Agent 能按更接近真实网页交互的方式理解页面内容。",
+    "href": "/learn-claude-code/tutorials/cc11"
+  },
+  "WebFetch": {
+    "summary": "抓取指定网页内容，适合读取文档、博客、接口说明和公开页面文本。它比通用联网搜索更偏向“已知链接的定点获取”。",
+    "href": "/learn-claude-code/tutorials/ct9"
+  },
+  "WebSearch": {
+    "summary": "执行联网搜索，用来获取仓库外的信息线索，再把结果带回本轮推理。它解决的是“我还不知道该打开哪个页面”的问题。",
+    "href": "/learn-claude-code/tutorials/ct10"
+  },
+  "ToolSearch": {
+    "summary": "在工具池里按能力搜索可用工具，帮助模型先理解“现在有什么工具能用”，再决定调用谁，尤其适合 MCP 和扩展工具很多的场景。",
+    "href": "/learn-claude-code/tutorials/cc6"
+  },
+  "Agent": {
+    "summary": "启动子 Agent 处理独立子任务，是 Claude Code 多 Agent 架构的核心入口。它能把复杂问题拆给不同执行单元并并行推进。",
+    "href": "/learn-claude-code/tutorials/ct1"
+  },
+  "SendMessage": {
+    "summary": "让 Agent 之间直接发消息，承担跨会话或子任务之间的信息传递职责。它是多 Agent 协作链路里的通信通道。",
+    "href": "/learn-claude-code/tutorials/ct22"
+  },
+  "TaskCreate": {
+    "summary": "创建结构化任务记录，把自然语言工作拆成可跟踪对象。Claude Code 的任务系统不是简单待办文本，而是面向执行流的状态实体。",
+    "href": "/learn-claude-code/tutorials/ct16"
+  },
+  "TaskGet": {
+    "summary": "按任务 ID 读取单个任务详情，用来回看任务描述、负责人、状态和上下文信息，适合在执行中间阶段精确追踪某一项工作。",
+    "href": "/learn-claude-code/tutorials/ct17"
+  },
+  "TaskList": {
+    "summary": "列出任务列表，帮助 Agent 在继续行动前先掌握当前有哪些未完成事项、进行中事项和整体任务分布。",
+    "href": "/learn-claude-code/tutorials/ct19"
+  },
+  "TaskUpdate": {
+    "summary": "更新任务状态、描述或负责人，让任务系统保持和真实执行进度同步。它是任务编排里非常关键的状态推进器。",
+    "href": "/learn-claude-code/tutorials/ct18"
+  },
+  "TaskStop": {
+    "summary": "终止正在运行的任务或子任务，避免错误执行继续扩散。它通常出现在取消、回滚、纠正计划或并发任务收敛阶段。",
+    "href": "/learn-claude-code/tutorials/ct20"
+  },
+  "TaskOutput": {
+    "summary": "读取任务输出结果，让主 Agent 可以查看子任务产物，而不用重新跑一次整个执行流程。这是任务系统闭环的重要一环。",
+    "href": "/learn-claude-code/tutorials/ct21"
+  },
+  "TeamCreate": {
+    "summary": "创建一个 Agent 团队或协作单元，让多个角色化执行器围绕同一目标工作。它体现的是 Claude Code 从单代理走向团队编排的能力。",
+    "href": "/learn-claude-code/tutorials/cc16"
+  },
+  "TeamDelete": {
+    "summary": "删除或解散已有的 Agent 团队配置，用来清理协作结构、结束试验性编排，或重建新的团队拓扑。",
+    "href": "/learn-claude-code/tutorials/cc16"
+  },
+  "ListPeers": {
+    "summary": "列出当前可通信的同伴会话或协作者，是多会话协作和消息路由前的发现步骤。目前属于偏实验性的协作能力。",
+    "href": "/learn-claude-code/tutorials/cc16"
+  },
+  "EnterPlanMode": {
+    "summary": "进入 Plan Mode，把当前问题从直接执行切换成先规划再行动。这个工具的核心价值不是干活，而是强制引入结构化计划阶段。",
+    "href": "/learn-claude-code/tutorials/ct14"
+  },
+  "ExitPlanMode": {
+    "summary": "退出 Plan Mode，表示规划阶段结束，系统可以回到执行态。它是 Claude Code 在规划与执行两种工作模式之间的切换开关。",
+    "href": "/learn-claude-code/tutorials/ct15"
+  },
+  "EnterWorktree": {
+    "summary": "进入独立 worktree 工作空间，把实验性修改和主工作区隔离开。它适合需要并行试验、避免污染当前分支的任务。",
+    "href": "/learn-claude-code/tutorials/cc15"
+  },
+  "ExitWorktree": {
+    "summary": "离开当前 worktree，收束隔离环境中的工作结果。它通常和 EnterWorktree 配对出现，形成临时执行沙盒式的工作流。",
+    "href": "/learn-claude-code/tutorials/cc15"
+  },
+  "VerifyPlanExecution": {
+    "summary": "检查计划执行是否按预期完成，用来做计划和实际结果之间的核对。这是 Plan Mode 里偏质量控制的一层能力。",
+    "href": "/learn-claude-code/tutorials/cc15"
+  },
+  "mcp": {
+    "summary": "MCP 通用入口工具，用来调用外部 MCP 服务器暴露出来的能力。它本质上是 Claude Code 接第三方工具生态的桥梁。",
+    "href": "/learn-claude-code/tutorials/cc11"
+  },
+  "ListMcpResources": {
+    "summary": "列出某个 MCP 服务可提供的资源，帮助 Agent 在真正读取之前先知道“这个外部系统里有什么可读内容”。",
+    "href": "/learn-claude-code/tutorials/ct23"
+  },
+  "ReadMcpResource": {
+    "summary": "读取具体 MCP 资源内容，把外部系统中的文档、数据或配置拉进当前对话上下文。它是 MCP 资源访问的实际读取动作。",
+    "href": "/learn-claude-code/tutorials/ct24"
+  },
+  "McpAuth": {
+    "summary": "负责 MCP 服务的认证与授权流程，让 Claude Code 能安全接入需要登录或令牌交换的外部服务，而不是默认全部开放访问。",
+    "href": "/learn-claude-code/tutorials/cc11"
+  },
+  "AskUserQuestion": {
+    "summary": "当缺少关键信息时主动向用户提问，而不是基于猜测继续执行。它是 Claude Code 保持交互式协作而不是盲目自动化的重要机制。",
+    "href": "/learn-claude-code/tutorials/ct12"
+  },
+  "TodoWrite": {
+    "summary": "维护待办清单，把长任务拆成显式步骤并持续更新。它更像过程管理工具，而不只是记笔记。",
+    "href": "/learn-claude-code/tutorials/ct11"
+  },
+  "Skill": {
+    "summary": "执行 Skills，把一组预定义工作方法、规范和流程注入当前任务。它让 Claude Code 可以复用高层工作套路，而不是每次从零开始。",
+    "href": "/learn-claude-code/tutorials/ct13"
+  },
+  "Config": {
+    "summary": "读写或调整 Claude Code 的配置项，让 Agent 能在一定边界内修改自身行为、能力开关和环境设置。",
+    "href": "/learn-claude-code/tutorials/cc19"
+  },
+  "RemoteTrigger": {
+    "summary": "面向远程触发场景的实验性工具，允许外部事件或远程端把某些动作推给当前会话，体现 Claude Code 正在向远程协作扩展。",
+    "href": "/learn-claude-code/tutorials/cc17"
+  },
+  "CronCreate": {
+    "summary": "创建定时任务，让 Claude Code 能按计划周期性执行动作。这类工具意味着它不只服务一次性会话，也在尝试进入自动化运维场景。",
+    "href": "/learn-claude-code/tutorials/cc17"
+  },
+  "CronDelete": {
+    "summary": "删除已有定时任务，用来回收自动化计划、停止周期作业，避免后台调度持续触发不再需要的执行。",
+    "href": "/learn-claude-code/tutorials/cc17"
+  },
+  "CronList": {
+    "summary": "列出现有定时任务，帮助 Agent 先掌握已经注册了哪些周期性动作，再决定是否新增、修改或删除。",
+    "href": "/learn-claude-code/tutorials/cc17"
+  },
+  "Snip": {
+    "summary": "把过长上下文做裁剪或摘要化处理，减轻对话历史对上下文窗口的压力。它服务的是长会话稳定性，而不是直接完成业务动作。",
+    "href": "/learn-claude-code/tutorials/cc8b"
+  },
+  "Workflow": {
+    "summary": "面向流程编排的实验性工具，目标是把多个步骤组织成可复用工作流，而不是每次靠模型即时临场发挥。",
+    "href": "/learn-claude-code/tutorials/cc12"
+  },
+  "TerminalCapture": {
+    "summary": "捕获终端输出或当前终端状态，把运行中的控制台信息结构化带回给模型。它适合调试、诊断和远程协作观察。",
+    "href": "/learn-claude-code/tutorials/cc17"
+  },
+  "Sleep": {
+    "summary": "让执行流等待一段时间后再继续，适合轮询、节流、等待外部系统状态变化等实验性自动化场景。",
+    "href": "/learn-claude-code/tutorials/cc17"
+  },
+  "SendUserMessage": {
+    "summary": "主动向用户发送一条消息，偏向远程或异步交互场景，不局限于当前终端即时问答。它体现的是会话外通知能力。",
+    "href": "/learn-claude-code/tutorials/cc17"
+  },
+  "StructuredOutput": {
+    "summary": "要求工具或流程以结构化格式产出结果，方便后续程序消费、校验或串进别的自动化步骤，而不是只返回自然语言文本。",
+    "href": "/learn-claude-code/tutorials/cc6"
+  },
+  "LSP": {
+    "summary": "通过语言服务器读取符号、定义、引用和类型信息，让 Claude Code 拿到比纯文本搜索更接近 IDE 的代码理解能力。",
+    "href": "/learn-claude-code/tutorials/ct25"
+  },
+  "SendUserFile": {
+    "summary": "把文件主动发送给用户或远端会话，适合异步协作、远程任务交付和自动化产物分发。",
+    "href": "/learn-claude-code/tutorials/cc17"
+  },
+  "PushNotification": {
+    "summary": "发送推送通知，把关键事件从终端会话扩展到外部提醒渠道。它让 Claude Code 的结果可以主动抵达用户，而不必一直盯着终端。",
+    "href": "/learn-claude-code/tutorials/cc17"
+  },
+  "Monitor": {
+    "summary": "持续观察某个对象、任务或环境状态，在出现变化时再触发下一步动作。它适合长时间运行的自动化监控类场景。",
+    "href": "/learn-claude-code/tutorials/cc17"
+  },
+  "SubscribePR": {
+    "summary": "订阅 Pull Request 状态变化，把代码审查和合并流程接入 Claude Code 的事件体系。它面向的是更工程化的协作闭环。",
+    "href": "/learn-claude-code/tutorials/cc12"
+  }
+}

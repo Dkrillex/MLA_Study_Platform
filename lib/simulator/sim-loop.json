@@ -1,0 +1,153 @@
+{
+  "title": "The Agent Loop",
+  "titleZh": "Agent 循环",
+  "subtitle": "从键盘按下到渲染响应，逐步穿越源码。",
+  "steps": [
+    {
+      "num": 1,
+      "name": "Input",
+      "title": "用户输入",
+      "file": "src/components/Input.tsx",
+      "summary": "读取键盘输入，支持多行编辑、上下方向键历史浏览、粘贴检测与大段文本警告。",
+      "explanation": "Ink 渲染层监听 stdin keypress 事件，维护一个可编辑的 Buffer。按回车触发 submit，将原始文本传入下一阶段。支持 Vim 模式切换。",
+      "headline": "用户输入消息或通过 `stdin` 管道把内容送进 Claude Code。",
+      "visualTitle": "claude-code",
+      "visualLines": [
+        "$ Find all TODO comments in src/ and create a summary"
+      ],
+      "code": "// src/components/Input.tsx\nconst handleKeyPress = (input: string, key: Key) => {\n  if (key.return) {\n    onSubmit(buffer.join(''))\n    setBuffer([])\n  } else if (key.upArrow) {\n    navigateHistory(-1)\n  } else {\n    setBuffer(prev => [...prev, input])\n  }\n}"
+    },
+    {
+      "num": 2,
+      "name": "Message",
+      "title": "消息构建",
+      "file": "src/query.ts",
+      "summary": "将输入文本封装为结构化 UserMessage，附加文件内容、记忆片段与工具结果。",
+      "explanation": "收集当前会话的文件附件、@mentioned 内容和 memory 片段，组装为 Anthropic Messages API 格式的 user role 消息块数组。",
+      "headline": "`createUserMessage()` 会把自然语言包装成 Anthropic 的消息对象。",
+      "visualTitle": "userMessage",
+      "code": "// src/query.ts\nconst userMessage: MessageParam = {\n  role: 'user',\n  content: [\n    { type: 'text', text: userInput },\n    ...attachments.map(toContentBlock),\n    ...memoryBlocks,\n  ]\n}"
+    },
+    {
+      "num": 3,
+      "name": "History",
+      "title": "历史记录",
+      "file": "src/utils/messages.ts",
+      "summary": "加载并整理对话历史，执行 microcompact 压缩旧消息，应对超长上下文。",
+      "explanation": "消息历史存储在内存中，每轮循环前执行 maybeCompact()。支持 autocompact（自动）、snip（截断旧轮次）和 microcompact（AI 驱动摘要压缩）三种策略。",
+      "headline": "历史消息会在每轮开始前做整理，必要时触发上下文压缩。",
+      "visualTitle": "history buffer",
+      "visualLines": [
+        "turn-41",
+        "turn-42",
+        "turn-43",
+        "microcompact()"
+      ],
+      "code": "// src/utils/messages.ts\nasync function maybeCompact(messages: Message[]) {\n  if (estimateTokens(messages) > COMPACT_THRESHOLD) {\n    return await microcompact(messages)\n  }\n  return messages\n}"
+    },
+    {
+      "num": 4,
+      "name": "System",
+      "title": "系统提示词",
+      "file": "src/utils/systemPrompt.ts",
+      "summary": "动态构建系统提示词：注入工具描述、CLAUDE.md 内容、环境信息与 hook 提示。",
+      "explanation": "系统提示词在每次 API 调用前重新组装：读取项目 CLAUDE.md 层级文件、当前目录信息、已安装工具列表，以及 hook_prompts 特性的额外提示。",
+      "headline": "系统提示词在发请求前动态重建，把工具、环境和 `CLAUDE.md` 一起拼进去。",
+      "visualTitle": "system prompt",
+      "code": "// src/utils/systemPrompt.ts\nasync function buildSystemPrompt(opts: BuildOpts) {\n  const parts = [BASE_PROMPT]\n  parts.push(await loadClaudeMds(opts.cwd))\n  parts.push(buildToolDescriptions(opts.tools))\n  parts.push(buildEnvironmentBlock(opts))\n  return parts.join('\n\n')\n}"
+    },
+    {
+      "num": 5,
+      "name": "API",
+      "title": "API 调用",
+      "file": "src/query.ts",
+      "summary": "通过 Anthropic SDK 流式调用 Claude API，内置指数退避重试与速率限制处理。",
+      "explanation": "使用 @anthropic-ai/sdk 的 stream() 方法，处理 SSE 事件流。遇到 429/529 时按退避策略重试，支持 Bedrock / Vertex 后端切换。",
+      "headline": "主循环通过流式 API 请求模型，并把系统提示词、历史和工具描述一起提交。",
+      "visualTitle": "messages.stream()",
+      "code": "// src/query.ts\nconst stream = await anthropic.messages.stream({\n  model: opts.model,\n  max_tokens: opts.maxTokens,\n  system: systemPrompt,\n  messages: normalizedMessages,\n  tools: toolDefinitions,\n})\nfor await (const event of stream) {\n  yield* processEvent(event)\n}"
+    },
+    {
+      "num": 6,
+      "name": "Tokens",
+      "title": "Token 流式输出",
+      "file": "src/query.ts",
+      "summary": "逐 token 接收流式响应，实时渲染到终端，统计输入输出 token 用量。",
+      "explanation": "监听 content_block_delta 事件，将 text_delta 立即推送给 Ink 渲染层。同时累积 usage 统计，供 /cost 命令展示。",
+      "headline": "返回的 token 会一边到达，一边被实时渲染到终端界面。",
+      "visualTitle": "streaming deltas",
+      "visualLines": [
+        "text_delta",
+        "message_delta",
+        "usage.output_tokens += ..."
+      ],
+      "code": "// src/query.ts\ncase 'content_block_delta':\n  if (event.delta.type === 'text_delta') {\n    yield { type: 'text', text: event.delta.text }\n    accumulatedText += event.delta.text\n  }\n  break\ncase 'message_delta':\n  usage.output_tokens += event.usage.output_tokens\n  break"
+    },
+    {
+      "num": 7,
+      "name": "Tools?",
+      "title": "工具判断",
+      "file": "src/query.ts",
+      "summary": "解析响应中的 tool_use 块，若存在则进入并发工具执行循环，否则直接完成。",
+      "explanation": "stop_reason 为 tool_use 时，提取所有 tool_use 内容块，传入 StreamingToolExecutor 并发执行。若 stop_reason 为 end_turn 则退出循环。",
+      "headline": "如果响应里出现 `tool_use`，Claude Code 就会切进工具执行分支。",
+      "visualTitle": "stop_reason",
+      "visualLines": [
+        "tool_use",
+        "end_turn"
+      ],
+      "code": "// src/query.ts\nif (response.stop_reason === 'tool_use') {\n  const toolUseBlocks = response.content\n    .filter(b => b.type === 'tool_use')\n  yield* runTools(toolUseBlocks, context)\n  // loop continues...\n} else {\n  return { type: 'terminal', response }\n}"
+    },
+    {
+      "num": 8,
+      "name": "Loop",
+      "title": "工具执行循环",
+      "file": "src/services/tools/StreamingToolExecutor.ts",
+      "summary": "并发执行所有工具调用，实时流式返回结果，追加到历史后再次调用 API。",
+      "explanation": "使用 Promise.allSettled 并发运行多个工具。每个工具执行前检查权限（allowedTools、dangerouslySkipPermissions）。结果包装为 tool_result 消息追加历史，触发下一轮循环。",
+      "headline": "工具结果会并发执行、回写历史，然后再次进入下一轮 API 调用。",
+      "visualTitle": "tool executor",
+      "code": "// src/services/tools/StreamingToolExecutor.ts\nconst results = await Promise.allSettled(\n  toolUseBlocks.map(async (block) => {\n    await checkPermission(block, context)\n    const tool = findTool(block.name)\n    return tool.execute(block.input, context)\n  })\n)\nmessages.push(buildToolResultMessage(results))"
+    },
+    {
+      "num": 9,
+      "name": "Render",
+      "title": "终端渲染",
+      "file": "src/components/*.tsx (Ink)",
+      "summary": "通过 Ink 框架将文本和工具输出渲染为 ANSI 彩色终端 UI，支持动态刷新。",
+      "explanation": "Ink 是基于 React 的终端 UI 库。Claude Code 用它渲染流式文本、工具摘要卡、加载指示器和交互式提示框，并通过 useInput() hook 响应键盘事件。",
+      "headline": "Ink 负责把文本、工具摘要和交互控件渲染成终端 UI。",
+      "visualTitle": "render tree",
+      "code": "// src/components/AssistantMessage.tsx\n<Box flexDirection=\"column\">\n  <StreamingText text={accumulatedText} />\n  {toolSummaries.map(s => (\n    <ToolSummaryCard key={s.id} summary={s} />\n  ))}\n</Box>"
+    },
+    {
+      "num": 10,
+      "name": "Hooks",
+      "title": "后处理钩子",
+      "file": "src/services/hooks.ts",
+      "summary": "执行 stop 钩子：提取记忆、分类任务、运行用户自定义的 shell post-tool 脚本。",
+      "explanation": "Stop hooks 在每轮 Agent 循环结束时触发。内置钩子包含记忆提取（EXTRACT_MEMORIES）、任务分类（TRANSCRIPT_CLASSIFIER）。用户可在 settings.json 的 hooks.Stop 中注册自定义 shell 命令。",
+      "headline": "本轮结束后会触发 stop hooks，提取记忆并运行用户自定义后处理。",
+      "visualTitle": "stop hooks",
+      "visualLines": [
+        "extractMemories()",
+        "runShellHook()"
+      ],
+      "code": "// src/services/hooks.ts\nasync function runStopHooks(context: HookContext) {\n  if (feature('EXTRACT_MEMORIES')) {\n    await extractMemories(context)\n  }\n  for (const hook of userStopHooks) {\n    await runShellHook(hook, context)\n  }\n}"
+    },
+    {
+      "num": 11,
+      "name": "Await",
+      "title": "等待输入",
+      "file": "src/query.ts",
+      "summary": "将控制权交还给输入层，渲染新的提示符，等待用户下一条消息。",
+      "explanation": "queryLoop 生成器返回 Terminal 信号，主进程重新渲染 prompt 组件，恢复 stdin 监听。对话历史在内存中保留，下一轮输入无缝延续上下文。",
+      "headline": "控制权回到输入层，新的 prompt 出现，等待用户下一条消息。",
+      "visualTitle": "await next input",
+      "visualLines": [
+        "return { type: 'terminal' }"
+      ],
+      "code": "// src/query.ts (queryLoop generator)\n// Return from generator signals completion\nreturn { type: 'terminal', exitCode: 0 }\n\n// Main loop catches Terminal, re-enables input\n// The cycle begins again from step 1..."
+    }
+  ]
+}
